@@ -1,0 +1,33 @@
+[
+    {
+        "name": "Ali",
+        "age": 23,
+        "skills": [
+            "python",
+            "mysql"
+        ],
+        "country": "iran",
+        "is_active": true
+    },
+    {
+        "name": "sara",
+        "age": 40,
+        "skills": [
+            "HTML",
+            "CSS"
+        ],
+        "country": "germany",
+        "is_active": false
+    },
+    {
+        "name": "omid",
+        "age": 39,
+        "skills": [
+            "python",
+            "pandas",
+            "java"
+        ],
+        "country": "iran",
+        "is_active": true
+    }
+]
